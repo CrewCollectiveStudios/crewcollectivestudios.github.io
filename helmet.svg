@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560">
+<defs>
+<linearGradient id="shell" x2=".85" y2=".85"><stop stop-color="#01eaff"/><stop offset=".22" stop-color="#0262f8"/><stop offset=".55" stop-color="#16298d"/><stop offset=".8" stop-color="#101441"/><stop offset="1" stop-color="#b51e87"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="#86ffff"/><stop offset=".49" stop-color="#146eff"/><stop offset="1" stop-color="#ff48bd"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+<path id="shellshape" d="M107 357Q53 187 175 99C284 19 469 67 496 208L520 224 507 245 396 263Q360 273 384 313L418 380 386 423 298 442 247 386 136 381Z"/>
+<g id="cage" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M401 300L547 326 579 401 551 470 427 443 361 377M579 401L449 383 394 341M470 315L491 389 483 455M547 326L528 396 510 460M395 417L442 424 468 380"/></g>
+<path id="fs" d="M180 261L210 161H290L281 185H232L228 199H269L262 222H221L209 261ZM371 161L364 185H315L311 198H348L359 210 346 251 332 261H256L264 237H317L321 223H284L274 212 286 173 301 161Z"/>
+</defs>
+<g transform="rotate(-9 320 265)">
+<path d="M43 252H580M17 271H558M68 289H608" stroke="#0964ec" stroke-width="4"/>
+<path d="M81 350H582M47 366H537" stroke="#ff279c" stroke-width="6"/>
+<path d="M124 284L365 265 496 245 477 295 404 324 425 377 371 410 307 426Z" fill="#05091b" stroke="#243986" stroke-width="8"/>
+<use href="#shellshape" stroke="url(#rim)" stroke-width="18" filter="url(#glow)"/>
+<use href="#shellshape" fill="url(#shell)" stroke="url(#rim)" stroke-width="6"/>
+<path d="M108 280Q102 129 259 83Q111 148 130 317ZM155 350L247 366 298 425 250 380 148 370Z" fill="#00cfff" opacity=".6"/>
+<path d="M302 62Q438 74 471 220L487 218Q454 77 302 62" fill="#ff41ab"/>
+<path d="M489 217L416 232 384 250 509 231" fill="#01071a"/>
+<path d="M195 122L249 104M273 100L302 99" stroke="#0b1659" stroke-width="11" stroke-linecap="round"/>
+<use href="#fs" stroke="#ff1493" stroke-width="19" filter="url(#glow)"/><use href="#fs" fill="#fff" stroke="#ff54be" stroke-width="2"/>
+<circle cx="308" cy="324" r="30" fill="#090f30" stroke="#2663d5" stroke-width="7"/><circle cx="308" cy="324" r="17" fill="#030413"/>
+<use href="#cage" stroke="#ff1a9a" filter="url(#glow)" stroke-width="16"/><use href="#cage" stroke="#080c24" stroke-width="19"/><use href="#cage" stroke="url(#rim)" stroke-width="11"/><use href="#cage" stroke="#ffe0fa" stroke-width="2"/>
+<circle cx="365" cy="378" r="15" fill="#142458" stroke="#93edff" stroke-width="5"/>
+</g></svg>
